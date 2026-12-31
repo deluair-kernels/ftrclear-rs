@@ -8,3 +8,7 @@ repository.workspace = true
 [dependencies]
 highs = "2.4"
 serde = { version = "1", features = ["derive"] }
+csv = "1.4"
+flate2 = "1"
+nalgebra = { version = "0.34", default-features = false, features = ["std"] }
+chrono = { version = "0.4", default-features = false, features = ["std"] }
