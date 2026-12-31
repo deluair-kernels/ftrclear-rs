@@ -1,0 +1,16 @@
+[package]
+name = "ftrclear-cli"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[dependencies]
+ftrclear-core = { path = "../ftrclear-core" }
+serde_json = "1"
+[[bin]]
+name = "ftrclear"
+path = "src/main.rs"
+[[bin]]
+name = "sft-bench"
+path = "../../benchmarks/kernel.rs"

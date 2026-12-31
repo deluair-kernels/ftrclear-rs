@@ -1,0 +1,25 @@
+{
+  "network": {
+    "ptdf": [[0.6666666666666666,0.3333333333333333,0],[0.3333333333333333,0.6666666666666666,0],[0.3333333333333333,-0.3333333333333333,0]],
+    "limits": [[70,65],[80,75],[60,60]],
+    "outages": [
+      {"line":0,"lodf":[-1,1,1],"limits":[[0,0],[100,80],[90,100]]},
+      {"line":1,"lodf":[1,-1,-1],"limits":[[100,80],[0,0],[90,100]]},
+      {"line":2,"lodf":[1,-1,-1],"limits":[[95,85],[95,85],[0,0]]}
+    ]
+  },
+  "stage_1a":[{"right":{"Obligation":[0,2]},"class":"All","mw":15}],
+  "stage_1b":[{"right":{"Obligation":[1,2]},"class":"On","mw":10}],
+  "rounds":[
+    [
+      {"right":{"Option":[0,2]},"class":"All","mw":80,"value":10},
+      {"right":{"Obligation":[1,2]},"class":"On","mw":45,"value":6},
+      {"right":{"Flowgate":[0,1]},"class":"Off","mw":30,"value":3}
+    ],
+    [
+      {"right":{"Obligation":[2,0]},"class":"All","mw":15,"value":-2},
+      {"right":{"Option":[0,2]},"class":"Off","mw":30,"value":7}
+    ]
+  ],
+  "settlements":[{"class":"On","prices":[20,22,32],"flowgate_prices":[0,0,0],"rent":800}]
+}
